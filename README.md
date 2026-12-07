@@ -6,6 +6,8 @@ This is a school profile for SDN 2 Ampeldento, Malang
 Link : [website](http://tiny.cc/schl-profile-web)
 
 ## v2 — "Buku Tulis"
+<img width="1322" height="749" alt="image" src="https://github.com/user-attachments/assets/6bbfb45f-0177-4f54-bca6-d0bbbf73d527" />
+
 The site was rebuilt from scratch as a plain static site (no jQuery, Bootstrap or build step). The look is an Indonesian school exercise book: ruled paper, a red margin line, and the *tegak bersambung* handwriting taught in SD (Playwrite ID typeface). Photos are stills from the 20-second school clip (`assets/video/suasana-sekolah.mp4`), plus three photos carried over from v1 (`kelas.jpg`, `guru.jpg`, `rapat-guru.jpg`).
 
 | File | What it is |
