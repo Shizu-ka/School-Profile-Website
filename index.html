@@ -1,441 +1,323 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="id">
 <head>
-
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="">
-  <meta name="author" content="">
-  <link href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-
-  <title>SDN 2 Ampeldento</title>
-  <link rel="icon" href="assets/images/favicon.png" type="image/png">
-
-  <!-- Bootstrap core CSS -->
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Additional CSS Files -->
-  <link rel="stylesheet" href="assets/css/fontawesome.css">
-  <link rel="stylesheet" href="assets/css/templatemo-grad-school.css">
-  <link rel="stylesheet" href="assets/css/owl.css">
-  <link rel="stylesheet" href="assets/css/lightbox.css">
-  <!--
-    
-TemplateMo 557 Grad School
-
-https://templatemo.com/tm-557-grad-school
-
--->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* Bahasa: pengunjung dari luar Indonesia (bahasa peramban bukan Indonesia DAN zona waktu bukan Indonesia)
+   diarahkan ke versi Inggris di en/. Pilihan lewat tombol ID/EN disimpan dan selalu didahulukan. */
+(function(){try{
+  if(/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|preview/i.test(navigator.userAgent))return;
+  var p=null,q=/[?&]bahasa=(id|en)(&|$)/.exec(location.search);
+  try{if(q)localStorage.setItem("bahasa",q[1]);p=q?q[1]:localStorage.getItem("bahasa")}catch(e){if(q)p=q[1]}
+  if(p!=="id"&&p!=="en"){
+    var b=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]).join(","),z="";
+    try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
+    p=(/(^|,)(id|in|jv|su)(-|,|$)/i.test(b)||/^Asia\/(Jakarta|Pontianak|Makassar|Jayapura|Ujung_Pandang)$/.test(z))?"id":"en";
+  }
+  if(p==="en")location.replace("en/index.html"+location.hash);
+}catch(e){}})();
+</script>
+<title>SDN 2 Ampeldento — Sekolah Dasar Negeri di Karangploso, Kab. Malang</title>
+<meta name="description" content="SD Negeri 2 Ampeldento, Jl. Sentana No. 100, Desa Ampeldento, Kec. Karangploso, Kab. Malang. Tanya pendaftaran lewat WhatsApp dan lihat lokasi sekolah.">
+<meta name="theme-color" content="#FDFEFF">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="SDN 2 Ampeldento — Karangploso, Kab. Malang">
+<meta property="og:description" content="Sekolah dasar negeri di Desa Ampeldento. Tanya pendaftaran lewat WhatsApp dan lihat lokasi sekolah.">
+<!-- Setelah situs online, ganti dengan alamat lengkap (https://…/assets/img/baris-pagi.jpg) supaya gambar muncul saat tautan dibagikan di WhatsApp -->
+<meta property="og:image" content="assets/img/baris-pagi.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="450">
+<link rel="alternate" hreflang="id" href="index.html">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<link rel="alternate" hreflang="x-default" href="index.html">
+<link rel="icon" href="assets/img/favicon-48.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/playwrite-id.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ElementarySchool","name":"SD Negeri 2 Ampeldento","alternateName":"SDN 2 Ampeldento","telephone":"+62812345678","address":{"@type":"PostalAddress","streetAddress":"Jl. Sentana No. 100, RT 19 RW 07, Desa Ampeldento, Kec. Karangploso","addressLocality":"Kabupaten Malang","addressRegion":"Jawa Timur","addressCountry":"ID"}}
+</script>
 </head>
-
 <body>
+<a class="lompat" href="#isi">Langsung ke isi</a>
 
-
-  <!--header-->
-  <header class="main-header clearfix" role="header">
-    <div class="logo">
-      <a href="#"><em>SDN 2</em> Ampeldento</a>
-    </div>
-    <a href="#menu" class="menu-link"><i class="fa fa-bars"></i></a>
-    <nav id="menu" class="main-nav" role="navigation">
-      <ul class="main-menu">
-        <li><a href="#section1">Home</a></li>
-        <li><a href="#section2">Tentang Kami</a></li>
-        <li><a href="#section4">Mata Pelajaran</a></li>
-        <!-- <li><a href="#section5">Video</a></li> -->
-        <li><a href="#section6">Kontak</a></li>
-        <!-- <li><a href="list_buku.html" class="external">list</a></li> -->
+<header class="kepala">
+  <div class="kepala__dalam">
+    <a class="merek" href="#beranda" aria-label="SDN 2 Ampeldento, ke bagian atas">
+      <img src="assets/img/logo-96.png" alt="" width="46" height="46">
+      <span><b>SDN 2 Ampeldento</b><small>Karangploso · Kab. Malang</small></span>
+    </a>
+    <nav class="menu" aria-label="Menu utama">
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#pelajaran">Pelajaran</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#kontak">Kontak</a></li>
       </ul>
     </nav>
-  </header>
-
-  <!-- ***** Main Banner Area Start ***** -->
-  <section class="section main-banner" id="top" data-section="section1">
-    <video autoplay muted loop id="bg-video">
-      <source src="assets/images/course-video.mp4" type="video/mp4" />
-    </video>
-
-    <div class="video-overlay header-text">
-      <div class="caption">
-        <h6>Ayo daftarkan putra putri anda di</h6>
-        <h2><em>SDN 2</em> Ampeldento</h2>
-        <h6 style="margin-top: 0px;">Karangploso, Kab. Malang</h6>
-        <div class="main-button">
-          <div class="scroll-to-section"><a href="#section2">Baca selengkapnya</a></div>
-        </div>
-      </div>
+    <div class="bahasa" role="group" aria-label="Pilih bahasa">
+      <a href="index.html?bahasa=id" lang="id" hreflang="id" data-bahasa="id" aria-current="true">ID<span class="sr"> – Bahasa Indonesia</span></a>
+      <a href="en/index.html" lang="en" hreflang="en" data-bahasa="en">EN<span class="sr"> – English</span></a>
     </div>
-  </section>
-  <!-- ***** Main Banner Area End ***** -->
+    <a class="tombol tombol--wa tombol--kecil kepala__wa" href="https://wa.me/62812345678" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span>
+    </a>
+  </div>
+</header>
 
+<!-- ikon bersama -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.1 5.6 11.7 6.2 12.5a1 1 0 0 0 1.6 0C13.400 20.700 19 14.100 19 9a7 7 0 0 0-7-7zm0 9.600A2.600 2.600 0 1 1 12 6.400a2.600 2.600 0 0 1 0 5.200z"/></symbol>
+  <symbol id="i-tik" viewBox="0 0 32 27"><path d="M3 14.500c3.200 2 5.800 5.500 7.600 9.500C13.800 15.500 20 7.500 29 3"/></symbol>
+</svg>
 
-  <section class="features">
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-4 col-12">
-          <div class="features-post">
-            <div class="features-content">
-              <div class="content-show">
-                <h4><i class="fa fa-pencil"></i>Kelas Berkualitas</h4>
-              </div>
-              <div class="content-hide">
-                <p>Menyediakan lingkungan pendidikan dan pengalaman belajar yang baik dan dimana 
-                  setiap siswa dapat mengembangkan potensi mereka secara maksimal, baik dalam bidang akademis maupun non-akademis. </p>
-                <p class="hidden-sm">Menyediakan lingkungan pendidikan dan pengalaman belajar yang baik</p>
-              </div>
-            </div>
+<main id="isi">
+
+  <!-- ===================== BERANDA ===================== -->
+  <section id="beranda" class="hero ruled" aria-labelledby="judul-beranda">
+    <div class="wrap">
+      <div class="dimargin hero__margin" aria-hidden="true">
+        <span class="label">Beranda</span>
+        <div class="cetak"><div class="cetak__isi"><img src="assets/img/bunga-amarilis.jpg" alt="" width="360" height="203" loading="lazy"></div></div>
+      </div>
+
+      <h1 id="judul-beranda">Ayo daftarkan <span class="utuh">putra-putri</span> Anda di
+        <span class="nama">SDN 2 Ampeldento<svg viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7.500C48 3.500 96 2.500 152 4.500s104 1.500 145-2" pathLength="320"/></svg></span>
+      </h1>
+
+      <div class="hero__grid">
+        <figure class="foto hero__foto">
+          <div class="cetak"><div class="cetak__isi">
+            <img src="assets/img/baris-pagi.jpg" width="800" height="450" fetchpriority="high"
+                 alt="Siswa berseragam merah putih dan bertopi berbaris sambil memegang pundak temannya di halaman SDN 2 Ampeldento, didampingi guru.">
+            <button class="cuplik" type="button" id="putar-cuplikan" data-video="assets/video/suasana-sekolah.mp4">
+              <span class="cuplik__ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3.500v17l15-8.500z"/></svg></span>
+              <span>Putar cuplikan <small>20 detik · 14 MB</small></span>
+            </button>
+          </div></div>
+          <figcaption>Baris pagi di halaman sekolah</figcaption>
+        </figure>
+        <div class="hero__teks">
+          <p>Sekolah dasar negeri di Desa Ampeldento, Kecamatan Karangploso, Kabupaten Malang. Ingin tahu soal pendaftaran? Tanyakan langsung ke sekolah.</p>
+          <div class="hero__aksi" id="aksi-utama">
+            <a class="tombol tombol--wa" href="#kontak">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Tanya lewat WhatsApp
+            </a>
+            <a class="tombol" href="#lokasi">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Lihat lokasi
+            </a>
           </div>
-        </div>
-        <div class="col-lg-4 col-12">
-          <div class="features-post second-features">
-            <div class="features-content">
-              <div class="content-show">
-                <h4><i class="fa fa-graduation-cap"></i>Guru Berkualitas</h4>
-              </div>
-              <div class="content-hide">
-                <p>Para guru mengabdikan sepenuh hati untuk menciptakan dan menerapkan lingkungan belajar yang menyenangkan, interaktif, 
-                  dan bermanfaat bagi seluruh siswa/i. Selain itu juga membimbing seluruh siswa menuju kesuksesan dan pengembangan karakter si anak. </p>
-                <p class="hidden-sm">Guru mengabdikan sepenuh hati untuk menciptakan dan menerapkan lingkungan belajar yang menyenangkan</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-4 col-12">
-          <div class="features-post third-features">
-            <div class="features-content">
-              <div class="content-show">
-                <h4><i class="fa fa-book"></i>Fasilitas Lengkap</h4>
-              </div>
-              <div class="content-hide">
-                <p>Lingkungan sekolah ini terus berusaha menciptakan lingkungan belajar dengan beberapa fasilitas guna mendukung perkembangan para 
-                  siswa, seperti adanya perpustakaan, masjid, ruang kelas, dan fasilitas lain yang akan menyesuaikan kebutuhan siswa. </p>
-                <p class="hidden-sm">Lingkungan sekolah ini terus berusaha menciptakan lingkungan belajar dengan beberapa fasilitas guna 
-                  mendukung perkembangan para siswa</p>
-              </div>
-            </div>
-          </div>
+          <ul class="hero__centang" aria-label="Keunggulan sekolah">
+            <li><svg class="tik" viewBox="0 0 32 27" aria-hidden="true"><use href="#i-tik"/></svg>Kelas berkualitas</li>
+            <li><svg class="tik" viewBox="0 0 32 27" aria-hidden="true"><use href="#i-tik"/></svg>Guru berkualitas</li>
+            <li><svg class="tik" viewBox="0 0 32 27" aria-hidden="true"><use href="#i-tik"/></svg>Fasilitas lengkap</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section why-us" data-section="section2">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-12">
-          <div class="section-heading">
-            <h2>Kenapa Memilih SDN 2?</h2>
-          </div>
-        </div>
-        <div class="col-md-12">
-          <div id='tabs'>
-            <ul>
-              <li><a href='#tabs-1'>Edukasi Berkualitas</a></li>
-              <li><a href='#tabs-2'>Top Manajemen</a></li>
-              <li><a href='#tabs-3'>Guru Berkualitas</a></li>
-            </ul>
-            <section class='tabs-content'>
-              <article id='tabs-1'>
-                <div class="row">
-                  <div class="col-md-6">
-                    <img src="assets/images/choose-us-image-01.png" alt="">
-                  </div>
-                  <div class="col-md-6">
-                    <h4>Edukasi Berkualitas</h4>
-                    <p>Berkomitmen untuk dapat memberikan ilmu dan pengetahuan yang terbaik bagi para siswa serta membentuk karakter anak didik menjadi 
-                      manusia yang berguna dan bermanfaat bagi bangsa dan berusaha mengembangkan potensi dan bakat anak didik secara optimal.</p>
-                  </div>
-                </div>
-              </article>
-              <article id='tabs-2'>
-                <div class="row">
-                  <div class="col-md-6">
-                    <img src="assets/images/choose-us-image-02.png" alt="">
-                  </div>
-                  <div class="col-md-6">
-                    <h4>Top Manajemen</h4>
-                    <p>Bertekad menjalankan setiap kebijakan dan program organisasi secara profesional dan transparan demi mencapai visi dan misi yang 
-                      telah ditetapkan. Membimbing karyawan dengan penuh dedikasi sehingga setiap sumber daya dikelola dan dikembangkan secara optimal 
-                      guna menambah value bagi organisasi.</p>
-                    <!-- <p>continue....</p> -->
-                  </div>
-                </div>
-              </article>
-              <article id='tabs-3'>
-                <div class="row">
-                  <div class="col-md-6">
-                    <img src="assets/images/choose-us-image-03.png" alt="">
-                  </div>
-                  <div class="col-md-6">
-                    <h4>Guru Berkualitas</h4>
-                    <p>Para guru mengabdikan sepenuh hati untuk menciptakan dan menerapkan lingkungan belajar yang menyenangkan, interaktif, dan 
-                      bermanfaat bagi seluruh siswa/i. Selain itu juga membimbing seluruh siswa menuju kesuksesan dan pengembangan karakter si anak. </p>
-                  </div>
-                </div>
-              </article>
-            </section>
-          </div>
-        </div>
-      </div>
-    </div>
+  <!-- ===================== PROFIL ===================== -->
+  <section id="profil" class="halaman" aria-labelledby="judul-profil">
+    <div class="kop"><div class="wrap">
+      <span class="label">Profil</span>
+      <h2 id="judul-profil">Kenapa memilih <span class="utuh">SDN 2 Ampeldento?</span></h2>
+    </div></div>
+    <div class="badan ruled"><div class="wrap">
+      <ul class="jawab">
+        <li class="butir">
+          <svg class="tik" viewBox="0 0 32 27" aria-hidden="true"><use href="#i-tik"/></svg>
+          <h3>Kelas berkualitas</h3>
+          <p>Menyediakan lingkungan pendidikan dan pengalaman belajar yang baik, tempat setiap siswa dapat mengembangkan potensinya secara maksimal, baik di bidang akademis maupun nonakademis.</p>
+          <figure class="foto">
+            <div class="cetak"><div class="cetak__isi"><img loading="lazy" src="assets/img/kelas.jpg" alt="Ruang kelas berdinding hijau: siswa duduk di bangku kayu menghadap papan tulis, guru berdiri di depan." width="386" height="289"></div></div>
+            <figcaption>Belajar di ruang kelas</figcaption>
+          </figure>
+        </li>
+        <li class="butir">
+          <svg class="tik" viewBox="0 0 32 27" aria-hidden="true"><use href="#i-tik"/></svg>
+          <h3>Guru berkualitas</h3>
+          <p>Para guru mengabdi sepenuh hati untuk menciptakan lingkungan belajar yang menyenangkan, interaktif, dan bermanfaat bagi seluruh siswa. Selain itu, para guru membimbing setiap siswa menuju keberhasilan dan membentuk karakter anak.</p>
+          <figure class="foto">
+            <div class="cetak"><div class="cetak__isi"><img loading="lazy" src="assets/img/guru.jpg" alt="Foto bersama peserta kegiatan sosialisasi di depan spanduk, di ruangan berdinding hijau." width="386" height="289"></div></div>
+            <figcaption>Foto bersama seusai sosialisasi</figcaption>
+          </figure>
+        </li>
+        <li class="butir">
+          <svg class="tik" viewBox="0 0 32 27" aria-hidden="true"><use href="#i-tik"/></svg>
+          <h3>Fasilitas lengkap</h3>
+          <p>Sekolah terus berusaha menciptakan lingkungan belajar dengan beberapa fasilitas guna mendukung perkembangan para siswa, seperti perpustakaan, masjid, ruang kelas, dan fasilitas lain yang menyesuaikan kebutuhan siswa.</p>
+          <figure class="foto">
+            <div class="cetak" style="--op:48% 40%"><div class="cetak__isi"><img loading="lazy" src="assets/img/lorong-tepat-waktu.jpg" alt="Lorong depan ruang kelas dengan tiang oranye dan papan gantung bergambar jam bertuliskan “Tepat Waktu adalah cermin kepribadian. Biasakanlah dari sekarang!”." width="800" height="450"></div></div>
+            <figcaption>Lorong depan ruang kelas</figcaption>
+          </figure>
+        </li>
+        <li class="butir">
+          <svg class="tik" viewBox="0 0 32 27" aria-hidden="true"><use href="#i-tik"/></svg>
+          <h3>Edukasi berkualitas</h3>
+          <p>Berkomitmen untuk dapat memberikan ilmu dan pengetahuan yang terbaik bagi para siswa serta membentuk karakter anak didik menjadi manusia yang berguna dan bermanfaat bagi bangsa, dan berusaha mengembangkan potensi dan bakat anak didik secara optimal.</p>
+          <figure class="foto">
+            <div class="cetak" style="--op:48% 90%"><div class="cetak__isi"><img loading="lazy" src="assets/img/guru-dan-murid.jpg" alt="Guru berbicara dengan siswa kelas rendah yang berkumpul di halaman depan ruang kelas." width="800" height="450"></div></div>
+            <figcaption>Guru bersama siswa di halaman</figcaption>
+          </figure>
+        </li>
+        <li class="butir">
+          <svg class="tik" viewBox="0 0 32 27" aria-hidden="true"><use href="#i-tik"/></svg>
+          <h3>Manajemen profesional</h3>
+          <p>Sekolah bertekad menjalankan setiap kebijakan dan program secara profesional dan terbuka demi mencapai visi dan misi yang telah ditetapkan. Guru dan tenaga kependidikan dibimbing dengan penuh dedikasi agar terus berkembang.</p>
+          <figure class="foto">
+            <div class="cetak"><div class="cetak__isi"><img loading="lazy" src="assets/img/rapat-guru.jpg" alt="Beberapa guru duduk di meja menghadap layar proyektor yang menampilkan pertemuan daring." width="386" height="289"></div></div>
+            <figcaption>Guru mengikuti pertemuan daring</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </div></div>
   </section>
 
-  <section class="section courses" data-section="section4">
-    <div class="container-fluid">
-      <div class="row">
-        <div class="col-md-12">
-          <div class="section-heading">
-            <h2>Mata Pelajaran</h2>
-          </div>
-        </div>
-        <div class="owl-carousel owl-theme">
-          <div class="item">
-            <img src="assets/images/courses-mm.jpg" alt="Course #1">
-            <div class="down-content">
-              <h4>Matematika</h4>
-              <!-- <p>I'm startin' to feel some sort of way You give me goosebumps every day And when you look at me and
-                smile I wanna say.</p> -->
-            </div>
-          </div>
-          <div class="item">
-            <img src="assets/images/courses-mipa.jpg" alt="Course #2">
-            <div class="down-content">
-              <h4>MIPA</h4>
-            </div>
-          </div>
-          <div class="item">
-            <img src="assets/images/courses-pancasila.jpg" alt="Course #3">
-            <div class="down-content">
-              <h4>Pancasila</h4>
-            </div>
-          </div>
-          <div class="item">
-            <img src="assets/images/courses-kwn.jpg" alt="Course #4">
-            <div class="down-content">
-              <h4>Kewarganegaraan</h4>
-            </div>
-          </div>
-          <div class="item">
-            <img src="assets/images/courses-olahraga.jpg" alt="Course #5">
-            <div class="down-content">
-              <h4>Olahraga</h4>
-            </div>
-          </div>
-          <div class="item">
-            <img src="assets/images/courses-seniBudaya.jpg" alt="Course #6">
-            <div class="down-content">
-              <h4>Seni Budaya</h4>
-            </div>
-          </div>
-          <div class="item">
-            <img src="assets/images/courses-bindo.jpg" alt="Course #7">
-            <div class="down-content">
-              <h4>Bahasa Indonesia</h4>
-            </div>
-          </div>
-          <div class="item">
-            <img src="assets/images/courses-bing.jpg" alt="Course #8">
-            <div class="down-content">
-              <h4>Bahasa Inggris</h4>
-            </div>
-          </div>
-          <div class="item">
-            <img src="assets/images/courses-agama.jpg" alt="Course #9">
-            <div class="down-content">
-              <h4>Agama</h4>
-            </div>
-          </div>
-          <div class="item">
-            <img src="assets/images/courses-ips.jpg" alt="">
-            <div class="down-content">
-              <h4>IPS</h4>
-            </div>
-          </div>
-          <!-- <div class="item">
-            <img src="assets/images/courses-01.jpg" alt="">
-            <div class="down-content">
-              <h4>Muatan Lokal</h4>
-            </div>
-          </div> -->
-        </div>
-      </div>
-    </div>
+  <!-- ===================== PELAJARAN ===================== -->
+  <section id="pelajaran" class="halaman" aria-labelledby="judul-pelajaran">
+    <div class="kop"><div class="wrap">
+      <span class="label">Pelajaran</span>
+      <h2 id="judul-pelajaran">Mata pelajaran</h2>
+    </div></div>
+    <div class="badan ruled"><div class="wrap">
+      <ul class="daftar">
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 14h12M14 8v12M28 14h12"/><path class="m" d="M9 29l10 10M19 29L9 39M28 34h12"/><circle class="mi" cx="34" cy="28" r="1.300"/><circle class="mi" cx="34" cy="40" r="1.300"/></svg>Matematika</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 6h12M20.500 6v13L9.500 37.500A3.200 3.200 0 0 0 12.300 42.500h23.400a3.200 3.200 0 0 0 2.800-5L27.500 19V6"/><path class="m" d="M14.500 30h19"/><circle class="m" cx="21" cy="36" r="1.500"/><circle class="m" cx="28" cy="34.500" r="1"/></svg>MIPA</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path class="m" d="M24 8l4.100 11.300 12.100.5-9.500 7.400L34 38.800 24 32l-10 6.800 3.300-11.600-9.500-7.400 12.100-.5z"/><path d="M6 44h36"/></svg>Pancasila</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path class="mi" d="M12 8h25v8.500H12z"/><path d="M12 5v39M12 8h25v17H12M7 44h10"/></svg>Kewarga&shy;negaraan</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path class="m" d="M24 17l6.700 4.800-2.600 7.900h-8.200l-2.600-7.900z"/><path d="M24 17V7M30.700 21.800l9.500-3M28.100 29.700l5.900 8M19.900 29.700l-5.900 8M17.300 21.800l-9.500-3"/></svg>Olahraga</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7C13.500 7 6 14.500 6 24s7.500 17 17 17c3 0 4.500-1.800 4.500-4 0-2.500-1.500-3.200-1.500-5.500 0-2 1.600-3.500 4-3.500h4.500c4.500 0 7.500-3 7.500-7C42 13 34 7 24 7z"/><circle cx="14.500" cy="23" r="2"/><circle class="m" cx="20.500" cy="15" r="2"/><circle cx="29.500" cy="14.500" r="2"/><circle class="m" cx="35.500" cy="20.500" r="2"/></svg>Seni Budaya</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><text class="b" x="2" y="26">Aa</text><path class="m" d="M3 36h26"/><path d="M38 6l5 3-11 19.500-5.500 3 .500-6zM27 25.500l5 3"/></svg>Bahasa Indonesia</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 8h32a3 3 0 0 1 3 3v19a3 3 0 0 1-3 3H23l-9.500 8.500V33H8a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3z"/><text x="24" y="25.500" text-anchor="middle">ABC</text></svg>Bahasa Inggris</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 23c-4.500-2.600-9.500-3.300-16-2.500v19c6.500-.8 11.500-.1 16 2.500 4.500-2.600 9.500-3.300 16-2.500v-19c-6.500-.8-11.500-.1-16 2.500zM24 23v19"/><path class="m" d="M24 5v9M13 8.500l4 7M35 8.500l-4 7"/></svg>Agama</li>
+        <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 7c-8.500 6-8.500 28 0 34M24 7c8.500 6 8.500 28 0 34"/><path class="m" d="M7 24h34M10 15h28M10 33h28"/></svg>IPS</li>
+      </ul>
+      <p class="catatan pelajaran__catatan">Sepuluh mata pelajaran</p>
+    </div></div>
   </section>
 
-
-  <section class="section video" data-section="section5">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-6 align-self-center">
-          <div class="left-content">
-            <span>presentasi kami adalah untuk Anda</span>
-            <h4>Tonton Video ini Untuk Mengetahui Lebih Tentang<em> SDN 2 Ampeldento</em></h4>
-            <p>Video ini berisi bagaimana pembelajaran di SDN 2 Ampeldento. Proses dan metode pembelajaran di sekolah dasar negeri ini ternyata begitu 
-              efektif dan kondusif membuat para peserta didik mampu mengikuti pelajaran dengan fokus dan antusias tinggi sehingga tujuan pembelajaran 
-              dapat tercapai dengan baik. 
-              <br><br>Praktik pembelajaran yang diimplementasikan oleh para guru dan staf di SDN 2 Ampeldento ini terus mengalami peningkatan mutu agar 
-              para siswa dapat terus belajar dan berkembang sesuai potensi maksimal mereka ke depannya.
-            </p>
-            <div class="main-button"><a rel="nofollow" href="https://www.youtube.com/embed/FWsYg1eezUc "
-                target="_blank">Tonton di Youtube</a></div>
-          </div>
-        </div>
-        <div class="col-md-6">
-          <article class="video-item">
-            <div class="video-caption">
-              <h4>Profil SDN 2 Ampeldento - YouTube</h4>
-            </div>
-            <figure>
-              <iframe width="560" height="315" src="https://www.youtube.com/embed/FWsYg1eezUc"
-                title="YouTube video player" frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen></iframe>
-            </figure>
-          </article>
+  <!-- ===================== VIDEO ===================== -->
+  <section id="video" class="halaman" aria-labelledby="judul-video">
+    <div class="kop"><div class="wrap">
+      <span class="label">Video</span>
+      <h2 id="judul-video">Lihat suasana belajar di sekolah</h2>
+    </div></div>
+    <div class="badan ruled"><div class="wrap video__grid">
+      <div class="pemutar">
+        <div class="pemutar__isi" id="pemutar">
+          <img loading="lazy" src="assets/img/halaman-sekolah.jpg" width="800" height="450" alt="Siswa berbaris di halaman SDN 2 Ampeldento didampingi guru.">
+          <button class="pemutar__tombol" type="button" id="putar" aria-label="Putar video Profil SDN 2 Ampeldento dari YouTube">
+            <span class="pemutar__segitiga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.500v17l15-8.500z"/></svg></span>
+            <span class="pemutar__teks">Putar video profil</span>
+          </button>
         </div>
       </div>
-    </div>
+      <div class="video__teks">
+        <p>Tonton video ini untuk mengetahui lebih banyak tentang SDN 2 Ampeldento. Video ini memperlihatkan bagaimana pembelajaran berlangsung di sekolah. Proses belajar yang kondusif membuat siswa dapat mengikuti pelajaran dengan fokus dan bersemangat.</p>
+        <p>Praktik pembelajaran yang diterapkan oleh para guru dan staf terus mengalami peningkatan mutu agar para siswa dapat terus belajar dan berkembang sesuai potensi maksimal mereka.</p>
+        <p class="kecil">Video diputar dari YouTube dan memakai kuota data. <a href="https://www.youtube.com/watch?v=FWsYg1eezUc" target="_blank" rel="noopener">Buka di aplikasi YouTube</a></p>
+      </div>
+    </div></div>
   </section>
 
-  <section class="section contact" data-section="section6">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-12">
-          <div class="section-heading">
-            <h2>Hubungi kami</h2>
-          </div>
+  <!-- ===================== KONTAK ===================== -->
+  <section id="kontak" class="halaman kontak" aria-labelledby="judul-kontak">
+    <div class="kop"><div class="wrap">
+      <span class="label">Kontak</span>
+      <h2 id="judul-kontak">Tanya sekolah lewat WhatsApp</h2>
+    </div></div>
+    <div class="badan ruled"><div class="wrap kontak__grid">
+
+      <form class="form" id="form-wa" action="https://wa.me/62812345678" method="get" target="_blank">
+        <h3>Tulis pesan Anda</h3>
+        <p class="ket">Isi nama dan pertanyaan, lalu tekan tombol “Kirim lewat WhatsApp”. WhatsApp akan terbuka dengan pesan yang sudah siap dikirim.</p>
+
+        <div class="isian">
+          <label for="f-nama">Nama Anda</label>
+          <input id="f-nama" name="nama" type="text" autocomplete="name" placeholder="Contoh: Ibu Sari" required>
+          <p class="galat" id="e-nama" role="alert" hidden>Nama belum diisi. Tulis nama Anda dulu.</p>
         </div>
-        <div class="col-md-6">
 
-          <!-- Do you need a working HTML contact-form script?
-                	
-                    Please visit https://templatemo.com/contact page -->
-
-          <form id="contact" action="" method="post">
-            <div class="row">
-              <div class="col-md-6">
-                <fieldset>
-                  <input name="name" type="text" class="form-control" id="name" placeholder="Nama Anda" required="">
-                </fieldset>
-              </div>
-              <div class="col-md-12">
-                <fieldset>
-                  <textarea name="message" rows="6" class="form-control" id="message" placeholder="Pesan Anda..."
-                    required=""></textarea>
-                </fieldset>
-              </div>
-              <div class="col-md-12">
-                <fieldset>
-                  <button type="submit" id="form-submit" class="button">
-                    <img src="assets/images/icon-whatsapp.png" alt="Icon">
-                    Kirim Sekarang
-                  </button>
-                </fieldset>
-              </div>
-            </div>
-          </form>
-          <script>
-            const form = document.getElementById('contact');
-
-            form.addEventListener('submit', e => {
-              e.preventDefault();
-
-              const name = document.getElementById('name').value;
-              const message = document.getElementById('message').value;
-              const nameText = `Perkenalkan saya ${name}`;
-              const url = `https://wa.me/6289639050608?text=${encodeURIComponent(nameText)} : %0A${encodeURIComponent(message)}`;
-
-              window.open(url, '_blank');
-            }); 
-          </script>
-        </div>
-        <div class="col-md-6">
-          <div id="map">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63229.38128570529!2d112.53215674612078!3d-7.912159999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7881edf4da3b03%3A0x29e70f6b6631dac5!2sSDN%202!5e0!3m2!1sid!2sid!4v1689327574077!5m2!1sid!2sid"
-              width="100%" height="422px" frameborder="0" style="border:0" allowfullscreen></iframe>
+        <fieldset class="isian cepat" id="cepat" hidden>
+          <legend>Mau tanya apa?</legend>
+          <div class="cepat__daftar">
+            <button class="keping" type="button" aria-pressed="false" data-pesan="Saya ingin bertanya tentang pendaftaran siswa baru.">Pendaftaran</button>
+            <button class="keping" type="button" aria-pressed="false" data-pesan="Apa saja syarat pendaftarannya?">Syarat daftar</button>
+            <button class="keping" type="button" aria-pressed="false" data-pesan="Jam berapa kegiatan belajar dimulai dan selesai?">Jam belajar</button>
           </div>
+        </fieldset>
+
+        <div class="isian">
+          <label for="f-pesan">Pesan</label>
+          <textarea id="f-pesan" name="text" placeholder="Tulis pertanyaan Anda di sini" required></textarea>
+          <p class="galat" id="e-pesan" role="alert" hidden>Pesan masih kosong. Tulis pertanyaan atau pilih salah satu di atas.</p>
+        </div>
+
+        <div class="pratinjau" id="kotak-pratinjau" hidden>
+          <p class="label">Yang akan terkirim</p>
+          <p class="pratinjau__isi" id="pratinjau">Perkenalkan, saya ….</p>
+        </div>
+
+        <button class="tombol tombol--wa" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Kirim lewat WhatsApp
+        </button>
+        <p class="ket">Nomor WhatsApp sekolah: <a class="utuh" href="https://wa.me/62812345678" target="_blank" rel="noopener">0812345678</a></p>
+      </form>
+
+      <div class="lokasi" id="lokasi">
+        <figure class="foto">
+          <div class="cetak"><div class="cetak__isi"><img loading="lazy" src="assets/img/gapura.jpg" width="800" height="450" alt="Gapura sekolah berwarna oranye bertuliskan SD Negeri 2 dan TK PGRI 3 Ampeldento, Jl. Sentana No. 100 RT 19 RW 07 Desa Ampeldento, Kecamatan Karangploso, dengan spanduk merah info pendaftaran."></div></div>
+          <figcaption>Gapura sekolah di Jl. Sentana</figcaption>
+        </figure>
+        <h3>Alamat sekolah</h3>
+        <address class="alamat">
+          <b>SD Negeri 2 Ampeldento</b><br>
+          Jl. Sentana No. 100, RT 19 RW 07<br>
+          Desa Ampeldento, Kec. Karangploso<br>
+          Kab. Malang, Jawa Timur
+        </address>
+        <div class="lokasi__aksi">
+          <a class="tombol" href="https://www.google.com/maps?cid=3019399029125667525" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Buka di Google Maps
+          </a>
+        </div>
+        <div class="peta" id="peta">
+          <svg class="peta__pin" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>
+          <button class="tombol tombol--kecil" type="button" id="muat-peta">Tampilkan peta di sini</button>
+          <p>Peta dimuat dari Google Maps dan memakai kuota data.</p>
         </div>
       </div>
-    </div>
+
+    </div></div>
   </section>
+</main>
 
-  <footer>
-    <div class="container">
-      <div class="row">
-        <div class="col-md-12">
-          <p><i class="fa fa-copyright"></i> Copyright 2023 by Shizuka
-
-            | <a href="https://github.com/Shizu-ka" rel="sponsored" target="_parent">Open Source</a></p>
-        </div>
-      </div>
+<footer class="kaki" id="kaki">
+  <div class="kaki__dalam">
+    <div class="kaki__merek">
+      <img src="assets/img/logo-192.png" alt="Lambang Tut Wuri Handayani" width="56" height="56" loading="lazy">
+      <div><b>SDN 2 Ampeldento</b><span>Jl. Sentana No. 100, Desa Ampeldento, Kec. Karangploso, Kab. Malang</span></div>
     </div>
-  </footer>
+    <nav class="kaki__menu" aria-label="Menu bawah">
+      <a href="#beranda">Beranda</a><a href="#profil">Profil</a><a href="#pelajaran">Pelajaran</a><a href="#video">Video</a><a href="#kontak">Kontak</a>
+      <!-- Aktifkan setelah assets/js/data-buku.js diisi data asli: <a href="list_buku.html">Perpustakaan</a> -->
+    </nav>
+    <p class="kaki__kredit">© 2023–2026 <a href="https://github.com/Shizu-ka" target="_blank" rel="noopener">Shizuka</a> · <a href="https://github.com/Shizu-ka/School-Profile-Website" target="_blank" rel="noopener">Open Source</a></p>
+  </div>
+</footer>
 
-  <!-- Scripts -->
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<div class="batang" id="batang" role="region" aria-label="Hubungi sekolah">
+  <a class="tombol tombol--wa" href="#kontak"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Tanya WhatsApp</a>
+  <a class="tombol" href="#lokasi"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Lokasi</a>
+</div>
 
-  <script src="assets/js/isotope.min.js"></script>
-  <script src="assets/js/owl-carousel.js"></script>
-  <script src="assets/js/lightbox.js"></script>
-  <script src="assets/js/tabs.js"></script>
-  <script src="assets/js/video.js"></script>
-  <script src="assets/js/slick-slider.js"></script>
-  <script src="assets/js/custom.js"></script>
-  <script>
-    //according to loftblog tut
-    $('.nav li:first').addClass('active');
-
-    var showSection = function showSection(section, isAnimate) {
-      var
-        direction = section.replace(/#/, ''),
-        reqSection = $('.section').filter('[data-section="' + direction + '"]'),
-        reqSectionPos = reqSection.offset().top - 0;
-
-      if (isAnimate) {
-        $('body, html').animate({
-          scrollTop: reqSectionPos
-        },
-          800);
-      } else {
-        $('body, html').scrollTop(reqSectionPos);
-      }
-
-    };
-
-    var checkSection = function checkSection() {
-      $('.section').each(function () {
-        var
-          $this = $(this),
-          topEdge = $this.offset().top - 80,
-          bottomEdge = topEdge + $this.height(),
-          wScroll = $(window).scrollTop();
-        if (topEdge < wScroll && bottomEdge > wScroll) {
-          var
-            currentId = $this.data('section'),
-            reqLink = $('a').filter('[href*=\\#' + currentId + ']');
-          reqLink.closest('li').addClass('active').
-            siblings().removeClass('active');
-        }
-      });
-    };
-
-    $('.main-menu, .scroll-to-section').on('click', 'a', function (e) {
-      if ($(e.target).hasClass('external')) {
-        return;
-      }
-      e.preventDefault();
-      $('#menu').removeClass('active');
-      showSection($(this).attr('href'), true);
-    });
-
-    $(window).scroll(function () {
-      checkSection();
-    });
-  </script>
+<script src="assets/js/site.js" defer></script>
 </body>
-
 </html>

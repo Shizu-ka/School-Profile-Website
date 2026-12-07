@@ -1,272 +1,136 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="id">
 <head>
-
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="">
-  <meta name="author" content="">
-  <link href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-
-  <title>Grad School HTML5 Template</title>
-
-  <!-- Bootstrap core CSS -->
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Additional CSS Files -->
-  <link rel="stylesheet" href="assets/css/fontawesome.css">
-  <link rel="stylesheet" href="assets/css/templatemo-grad-school.css">
-  <link rel="stylesheet" href="assets/css/owl.css">
-  <link rel="stylesheet" href="assets/css/lightbox.css">
-
-  <style>
-    .list-group-mine .list-group-item {
-      background-color: #162238 !important;
-      border-top: 1px solid #0091b5;
-      border-left-color: #0091b5;
-      border-right-color: #0091b5;
-      border-bottom: 1px solid #0091b5;
-      color: #fff;
-      font-size: 15px !important;
-      width: 700px;
-    }
-
-    .list-group-mine .list-group-item:hover {
-      background-color: #162238;
-    }
-
-    ul {
-      display: flex;
-      justify-content: center;
-      /* centers horizontally */
-      align-items: center;
-      /* centers vertically */
-    }
-
-    .tab-list li {
-      width: 500px;
-    }
-  </style>
-  <!--
-    
-TemplateMo 557 Grad School
-
-https://templatemo.com/tm-557-grad-school
-
--->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* Bahasa: pengunjung dari luar Indonesia (bahasa peramban bukan Indonesia DAN zona waktu bukan Indonesia)
+   diarahkan ke versi Inggris di en/. Pilihan lewat tombol ID/EN disimpan dan selalu didahulukan. */
+(function(){try{
+  if(/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|preview/i.test(navigator.userAgent))return;
+  var p=null,q=/[?&]bahasa=(id|en)(&|$)/.exec(location.search);
+  try{if(q)localStorage.setItem("bahasa",q[1]);p=q?q[1]:localStorage.getItem("bahasa")}catch(e){if(q)p=q[1]}
+  if(p!=="id"&&p!=="en"){
+    var b=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]).join(","),z="";
+    try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
+    p=(/(^|,)(id|in|jv|su)(-|,|$)/i.test(b)||/^Asia\/(Jakarta|Pontianak|Makassar|Jayapura|Ujung_Pandang)$/.test(z))?"id":"en";
+  }
+  if(p==="en")location.replace("en/list_buku.html"+location.hash);
+}catch(e){}})();
+</script>
+<title>Perpustakaan — SDN 2 Ampeldento</title>
+<meta name="description" content="Daftar buku perpustakaan SD Negeri 2 Ampeldento, Karangploso, Kab. Malang. Cari judul atau pilih kategori.">
+<!-- Hapus baris noindex ini setelah assets/js/data-buku.js berisi data asli -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FDFEFF">
+<link rel="alternate" hreflang="id" href="list_buku.html">
+<link rel="alternate" hreflang="en" href="en/list_buku.html">
+<link rel="alternate" hreflang="x-default" href="list_buku.html">
+<link rel="icon" href="assets/img/favicon-48.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
-
 <body>
+<a class="lompat" href="#isi">Langsung ke isi</a>
 
-
-  <!--header-->
-  <header class="main-header clearfix" role="header">
-    <div class="logo">
-      <a href="#"><em>SDN 2</em> Ampeldento</a>
-    </div>
-    <a href="#menu" class="menu-link"><i class="fa fa-bars"></i></a>
-    <nav id="menu" class="main-nav" role="navigation">
-      <ul class="main-menu">
-        <li><a href="index.html" class="external">Home</a></li>
-        <li><a href="#section6">List Buku</a></li>
+<header class="kepala">
+  <div class="kepala__dalam">
+    <a class="merek" href="index.html#beranda" aria-label="SDN 2 Ampeldento, ke beranda">
+      <img src="assets/img/logo-96.png" alt="" width="46" height="46">
+      <span><b>SDN 2 Ampeldento</b><small>Karangploso · Kab. Malang</small></span>
+    </a>
+    <nav class="menu" aria-label="Menu utama">
+      <ul>
+        <li><a href="index.html#beranda">Beranda</a></li>
+        <li><a href="index.html#profil">Profil</a></li>
+        <li><a href="index.html#pelajaran">Pelajaran</a></li>
+        <li><a href="index.html#video">Video</a></li>
+        <li><a href="index.html#kontak">Kontak</a></li>
       </ul>
     </nav>
-  </header>
-
-  <!-- ***** Main Banner Area Start ***** -->
-  <section class="section main-banner" id="top" data-section="section1">
-    <video autoplay muted loop id="bg-video">
-      <source src="assets/images/course-video.mp" type="video/mp4" />
-    </video>
-
-    <div class="video-overlay header-text">
-      <div class="caption">
-        <h6>Mari kunjungi perpustakaan </h6>
-        <h2><em>SDN 2</em> Ampeldento</h2>
-        <div class="main-button">
-          <div class="scroll-to-section"><a href="#section6">Lihat list bukunya</a></div>
-        </div>
-      </div>
+    <div class="bahasa" role="group" aria-label="Pilih bahasa">
+      <a href="list_buku.html?bahasa=id" lang="id" hreflang="id" data-bahasa="id" aria-current="true">ID<span class="sr"> – Bahasa Indonesia</span></a>
+      <a href="en/list_buku.html" lang="en" hreflang="en" data-bahasa="en">EN<span class="sr"> – English</span></a>
     </div>
+    <a class="tombol tombol--wa tombol--kecil kepala__wa" href="https://wa.me/62812345678" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<!-- ikon bersama -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.1 5.6 11.7 6.2 12.5a1 1 0 0 0 1.6 0C13.400 20.700 19 14.100 19 9a7 7 0 0 0-7-7zm0 9.600A2.600 2.600 0 1 1 12 6.400a2.600 2.600 0 0 1 0 5.200z"/></symbol>
+  <symbol id="i-tik" viewBox="0 0 32 27"><path d="M3 14.500c3.200 2 5.800 5.500 7.600 9.500C13.800 15.500 20 7.500 29 3"/></symbol>
+</svg>
+
+<main id="isi">
+  <section id="perpustakaan" class="halaman halaman--pertama" aria-labelledby="judul-perpus">
+    <div class="kop"><div class="wrap">
+      <span class="label">Perpustakaan</span>
+      <h1 id="judul-perpus">Daftar buku perpustakaan</h1>
+    </div></div>
+    <div class="badan ruled"><div class="wrap">
+
+      <p class="pengantar">Cari judul buku atau pilih kategori.</p>
+
+      <p class="pemberitahuan" id="contoh" hidden><b>Daftar ini masih contoh.</b> Judul-judul di bawah bukan daftar buku perpustakaan yang sebenarnya.</p>
+
+      <p class="pemberitahuan" id="gagal" hidden><b>Daftar buku belum bisa ditampilkan.</b> Muat ulang halaman ini, atau tanyakan langsung ke sekolah lewat WhatsApp.</p>
+
+      <form class="form cari" id="form-cari" role="search" aria-label="Cari buku">
+        <div class="cari__isian">
+          <label for="f-cari">Cari judul buku</label>
+          <input id="f-cari" type="search" inputmode="search" autocomplete="off" placeholder="Contoh: dongeng" aria-controls="tabel-buku">
+        </div>
+        <fieldset class="isian cepat">
+          <legend>Kategori</legend>
+          <div class="cepat__daftar" id="kategori"></div>
+        </fieldset>
+      </form>
+
+      <p class="label" id="jumlah" role="status" aria-live="polite"></p>
+
+      <table class="buku" id="tabel-buku">
+        <caption class="sr">Daftar buku perpustakaan SDN 2 Ampeldento</caption>
+        <thead>
+          <tr><th scope="col" class="buku__no">No.</th><th scope="col">Judul buku</th><th scope="col" class="buku__kat">Kategori</th></tr>
+        </thead>
+        <tbody id="isi-buku"></tbody>
+      </table>
+
+      <div class="kosong" id="kosong" hidden>
+        <p id="kata-kosong"></p>
+        <p class="ket">Coba kata lain yang lebih pendek, atau tampilkan semua buku.</p>
+        <button class="tombol tombol--kecil" type="button" id="ulang">Tampilkan semua buku</button>
+      </div>
+
+      <noscript><p class="pemberitahuan">Daftar buku memerlukan JavaScript. Aktifkan JavaScript di peramban Anda, atau tanyakan langsung ke sekolah lewat WhatsApp.</p></noscript>    </div></div>
   </section>
-  <!-- ***** Main Banner Area End ***** -->
+</main>
 
-  <section class="section why-us" data-section="section6">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-12">
-          <div class="section-heading">
-            <h2>Daftar Buku di SDN 2</h2>
-          </div>
-        </div>
-        <div class="col-md-12">
-          <div id='tabs'>
-            <ul class="tab-list">
-              <li><a href='#tabs-1'>Matematika</a></li>
-              <li><a href='#tabs-2'>Geografi</a></li>
-              <li><a href='#tabs-3'>Bahasa Indonesia</a></li>
-              <li><a href='#tabs-4'>Bahasa Inggris</a></li>
-              <li><a href='#tabs-5'>Fiksi</a></li>
-            </ul>
-            <section class='tabs-content'>
-              <article id='tabs-1'>
-                <div class="row">
-                  <div class="col-md-3">
-                  </div>
-                  <div class="col-md-6 list-group list-group-mine">
-                    <ul class="list-group">
-                      <li class="list-group-item">Cras justo odio1</li>
-                      <li class="list-group-item">Dapibus ac facilisis in</li>
-                      <li class="list-group-item">Morbi leo risus</li>
-                      <li class="list-group-item">Porta ac consectetur ac</li>
-                      <li class="list-group-item">Vestibulum at eros</li>
-                    </ul>
-                  </div>
-                </div>
-              </article>
-              <article id='tabs-2'>
-                <div class="row">
-                  <div class="col-md-3">
-                  </div>
-                  <div class="col-md-6 list-group list-group-mine">
-                    <ul class="list-group">
-                      <li class="list-group-item">Cras justo odio2</li>
-                      <li class="list-group-item">Dapibus ac facilisis in</li>
-                      <li class="list-group-item">Morbi leo risus</li>
-                      <li class="list-group-item">Porta ac consectetur ac</li>
-                      <li class="list-group-item">Vestibulum at eros</li>
-                    </ul>
-                  </div>
-                </div>
-              </article>
-              <article id='tabs-3'>
-                <div class="row">
-                  <div class="col-md-3">
-                  </div>
-                  <div class="col-md-6 list-group list-group-mine">
-                    <ul class="list-group">
-                      <li class="list-group-item">Cras justo odio3</li>
-                      <li class="list-group-item">Dapibus ac facilisis in</li>
-                      <li class="list-group-item">Morbi leo risus</li>
-                      <li class="list-group-item">Porta ac consectetur ac</li>
-                      <li class="list-group-item">Vestibulum at eros</li>
-                    </ul>
-                  </div>
-                </div>
-              </article>
-              <article id='tabs-4'>
-                <div class="row">
-                  <div class="col-md-3">
-                  </div>
-                  <div class="col-md-6 list-group list-group-mine">
-                    <ul class="list-group">
-                      <li class="list-group-item">Cras justo odio4</li>
-                      <li class="list-group-item">Dapibus ac facilisis in</li>
-                      <li class="list-group-item">Morbi leo risus</li>
-                      <li class="list-group-item">Porta ac consectetur ac</li>
-                      <li class="list-group-item">Vestibulum at eros</li>
-                    </ul>
-                  </div>
-                </div>
-              </article>
-              <article id='tabs-5'>
-                <div class="row">
-                  <div class="col-md-3">
-                  </div>
-                  <div class="col-md-6 list-group list-group-mine">
-                    <ul class="list-group">
-                      <li class="list-group-item">Cras justo odio5</li>
-                      <li class="list-group-item">Dapibus ac facilisis in</li>
-                      <li class="list-group-item">Morbi leo risus</li>
-                      <li class="list-group-item">Porta ac consectetur ac</li>
-                      <li class="list-group-item">Vestibulum at eros</li>
-                    </ul>
-                  </div>
-                </div>
-              </article>
-            </section>
-          </div>
-        </div>
-      </div>
+<footer class="kaki" id="kaki">
+  <div class="kaki__dalam">
+    <div class="kaki__merek">
+      <img src="assets/img/logo-192.png" alt="Lambang Tut Wuri Handayani" width="56" height="56" loading="lazy">
+      <div><b>SDN 2 Ampeldento</b><span>Jl. Sentana No. 100, Desa Ampeldento, Kec. Karangploso, Kab. Malang</span></div>
     </div>
-  </section>
+    <nav class="kaki__menu" aria-label="Menu bawah">
+      <a href="index.html#beranda">Beranda</a><a href="index.html#profil">Profil</a><a href="index.html#pelajaran">Pelajaran</a><a href="index.html#video">Video</a><a href="index.html#kontak">Kontak</a>
+    </nav>
+    <p class="kaki__kredit">© 2023–2026 <a href="https://github.com/Shizu-ka" target="_blank" rel="noopener">Shizuka</a> · <a href="https://github.com/Shizu-ka/School-Profile-Website" target="_blank" rel="noopener">Open Source</a></p>
+  </div>
+</footer>
 
-  <footer>
-    <div class="container">
-      <div class="row">
-        <div class="col-md-12">
-          <p><i class="fa fa-copyright"></i> Copyright 2023 by Yosia
+<div class="batang" id="batang-buku" role="region" aria-label="Hubungi sekolah">
+  <a class="tombol tombol--wa" href="index.html#kontak"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Tanya WhatsApp</a>
+  <a class="tombol" href="index.html#lokasi"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Lokasi</a>
+</div>
 
-            | <a href="https://github.com/Shizu-ka" rel="sponsored" target="_parent">Open Source</a></p>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Scripts -->
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-  <script src="assets/js/isotope.min.js"></script>
-  <script src="assets/js/owl-carousel.js"></script>
-  <script src="assets/js/lightbox.js"></script>
-  <script src="assets/js/tabs.js"></script>
-  <script src="assets/js/video.js"></script>
-  <script src="assets/js/slick-slider.js"></script>
-  <script src="assets/js/custom.js"></script>
-  <script>
-    //according to loftblog tut
-    $('.nav li:first').addClass('active');
-
-    var showSection = function showSection(section, isAnimate) {
-      var
-        direction = section.replace(/#/, ''),
-        reqSection = $('.section').filter('[data-section="' + direction + '"]'),
-        reqSectionPos = reqSection.offset().top - 0;
-
-      if (isAnimate) {
-        $('body, html').animate({
-          scrollTop: reqSectionPos
-        },
-          800);
-      } else {
-        $('body, html').scrollTop(reqSectionPos);
-      }
-
-    };
-
-    var checkSection = function checkSection() {
-      $('.section').each(function () {
-        var
-          $this = $(this),
-          topEdge = $this.offset().top - 80,
-          bottomEdge = topEdge + $this.height(),
-          wScroll = $(window).scrollTop();
-        if (topEdge < wScroll && bottomEdge > wScroll) {
-          var
-            currentId = $this.data('section'),
-            reqLink = $('a').filter('[href*=\\#' + currentId + ']');
-          reqLink.closest('li').addClass('active').
-            siblings().removeClass('active');
-        }
-      });
-    };
-
-    $('.main-menu, .scroll-to-section').on('click', 'a', function (e) {
-      if ($(e.target).hasClass('external')) {
-        return;
-      }
-      e.preventDefault();
-      $('#menu').removeClass('active');
-      showSection($(this).attr('href'), true);
-    });
-
-    $(window).scroll(function () {
-      checkSection();
-    });
-  </script>
+<script src="assets/js/data-buku.js" defer></script>
+<script src="assets/js/perpustakaan.js" defer></script>
+<script src="assets/js/site.js" defer></script>
 </body>
-
 </html>

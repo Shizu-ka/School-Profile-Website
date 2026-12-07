@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Library — SDN 2 Ampeldento</title>
+<meta name="description" content="Book list of the SD Negeri 2 Ampeldento school library in Karangploso, Malang Regency, Indonesia. Search by title or pick a category.">
+<!-- Remove this noindex line once assets/js/data-buku.js holds the real data -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FDFEFF">
+<link rel="alternate" hreflang="id" href="../list_buku.html">
+<link rel="alternate" hreflang="en" href="list_buku.html">
+<link rel="alternate" hreflang="x-default" href="../list_buku.html">
+<link rel="icon" href="../assets/img/favicon-48.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="lompat" href="#isi">Skip to content</a>
+
+<header class="kepala">
+  <div class="kepala__dalam">
+    <a class="merek" href="index.html#beranda" aria-label="SDN 2 Ampeldento, home page">
+      <img src="../assets/img/logo-96.png" alt="" width="46" height="46">
+      <span><b>SDN 2 Ampeldento</b><small>Karangploso · Malang, Indonesia</small></span>
+    </a>
+    <nav class="menu" aria-label="Main menu">
+      <ul>
+        <li><a href="index.html#beranda">Home</a></li>
+        <li><a href="index.html#profil">Profile</a></li>
+        <li><a href="index.html#pelajaran">Subjects</a></li>
+        <li><a href="index.html#video">Video</a></li>
+        <li><a href="index.html#kontak">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="bahasa" role="group" aria-label="Choose language">
+      <a href="../list_buku.html?bahasa=id" lang="id" hreflang="id" data-bahasa="id">ID<span class="sr"> – Bahasa Indonesia</span></a>
+      <a href="list_buku.html" lang="en" hreflang="en" data-bahasa="en" aria-current="true">EN<span class="sr"> – English</span></a>
+    </div>
+    <a class="tombol tombol--wa tombol--kecil kepala__wa" href="https://wa.me/62812345678" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<!-- ikon bersama -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.1 5.6 11.7 6.2 12.5a1 1 0 0 0 1.6 0C13.400 20.700 19 14.100 19 9a7 7 0 0 0-7-7zm0 9.600A2.600 2.600 0 1 1 12 6.400a2.600 2.600 0 0 1 0 5.200z"/></symbol>
+  <symbol id="i-tik" viewBox="0 0 32 27"><path d="M3 14.500c3.200 2 5.800 5.500 7.600 9.500C13.800 15.500 20 7.500 29 3"/></symbol>
+</svg>
+
+<main id="isi">
+  <section id="perpustakaan" class="halaman halaman--pertama" aria-labelledby="judul-perpus">
+    <div class="kop"><div class="wrap">
+      <span class="label">Library</span>
+      <h1 id="judul-perpus">Library book list</h1>
+    </div></div>
+    <div class="badan ruled"><div class="wrap">
+
+      <p class="pengantar">Search for a book title or pick a category.</p>
+
+      <p class="pemberitahuan" id="contoh" hidden><b>This list is still a sample.</b> The titles below are not the library’s actual collection.</p>
+
+      <p class="pemberitahuan" id="gagal" hidden><b>The book list cannot be shown yet.</b> Reload this page, or ask the school directly on WhatsApp.</p>
+
+      <form class="form cari" id="form-cari" role="search" aria-label="Search books">
+        <div class="cari__isian">
+          <label for="f-cari">Search book titles</label>
+          <input id="f-cari" type="search" inputmode="search" autocomplete="off" placeholder="Example: atlas" aria-controls="tabel-buku">
+        </div>
+        <fieldset class="isian cepat">
+          <legend>Category</legend>
+          <div class="cepat__daftar" id="kategori"></div>
+        </fieldset>
+      </form>
+
+      <p class="label" id="jumlah" role="status" aria-live="polite"></p>
+
+      <table class="buku" id="tabel-buku">
+        <caption class="sr">SDN 2 Ampeldento library book list</caption>
+        <thead>
+          <tr><th scope="col" class="buku__no">No.</th><th scope="col">Title</th><th scope="col" class="buku__kat">Category</th></tr>
+        </thead>
+        <tbody id="isi-buku"></tbody>
+      </table>
+
+      <div class="kosong" id="kosong" hidden>
+        <p id="kata-kosong"></p>
+        <p class="ket">Try a shorter word, or show all books.</p>
+        <button class="tombol tombol--kecil" type="button" id="ulang">Show all books</button>
+      </div>
+
+      <noscript><p class="pemberitahuan">The book list needs JavaScript. Turn on JavaScript in your browser, or ask the school directly on WhatsApp.</p></noscript>    </div></div>
+  </section>
+</main>
+
+<footer class="kaki" id="kaki">
+  <div class="kaki__dalam">
+    <div class="kaki__merek">
+      <img src="../assets/img/logo-192.png" alt="Tut Wuri Handayani emblem" width="56" height="56" loading="lazy">
+      <div><b>SDN 2 Ampeldento</b><span>Jl. Sentana No. 100, Desa Ampeldento, Kec. Karangploso, Kab. Malang, Indonesia</span></div>
+    </div>
+    <nav class="kaki__menu" aria-label="Footer menu">
+      <a href="index.html#beranda">Home</a><a href="index.html#profil">Profile</a><a href="index.html#pelajaran">Subjects</a><a href="index.html#video">Video</a><a href="index.html#kontak">Contact</a>
+    </nav>
+    <p class="kaki__kredit">© 2023–2026 <a href="https://github.com/Shizu-ka" target="_blank" rel="noopener">Shizuka</a> · <a href="https://github.com/Shizu-ka/School-Profile-Website" target="_blank" rel="noopener">Open Source</a></p>
+  </div>
+</footer>
+
+<div class="batang" id="batang-buku" role="region" aria-label="Contact the school">
+  <a class="tombol tombol--wa" href="index.html#kontak"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Ask on WhatsApp</a>
+  <a class="tombol" href="index.html#lokasi"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>Location</a>
+</div>
+
+<script src="../assets/js/data-buku.js" defer></script>
+<script src="../assets/js/perpustakaan.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
