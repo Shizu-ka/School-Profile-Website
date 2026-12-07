@@ -38,6 +38,7 @@ Screenshots of the first version (TemplateMo "Grad School" template):
 
 ![image](https://github.com/Shizu-ka/School-Profile-Website/assets/58659139/eab76175-8956-41d9-ae38-b82066f7e14f)
 
+Available here : https://github.com/Shizu-ka/School-Profile-Website/tree/64b6b72c65be14bc0e5b1626115c522629513ba2
 
 ### LICENSE
 <a href="https://creativecommons.org/licenses/by-nc/4.0/">
